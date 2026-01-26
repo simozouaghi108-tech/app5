@@ -1,1 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Static Site</title>
 
+    <!-- 🛡️ Sentinel: Content Security Policy (CSP)
+         Restricts resources to the same origin to prevent XSS attacks.
+    -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'self';">
+
+    <!-- 🛡️ Sentinel: Referrer Policy
+         Controls how much referrer information is included with requests.
+    -->
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+</head>
+<body>
+    <h1>Welcome</h1>
+    <p>This page is configured with secure defaults.</p>
+</body>
+</html>
