@@ -1,1 +1,22 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Security: Content Security Policy - Only allow resources from same origin, no inline styles/scripts -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self';">
+    <!-- Security: Referrer Policy - Do not leak full URL on cross-origin requests -->
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="stylesheet" href="style.css">
+    <title>Sentinel Secure App</title>
+</head>
+<body>
+    <h1>Sentinel Secure App</h1>
+    <p>This application is secured with:</p>
+    <ul>
+        <li><strong>Content-Security-Policy:</strong> default-src 'self'; style-src 'self'</li>
+        <li><strong>Referrer-Policy:</strong> strict-origin-when-cross-origin</li>
+    </ul>
+    <div class="security-badge">Protected by Sentinel 🛡️</div>
+</body>
+</html>
